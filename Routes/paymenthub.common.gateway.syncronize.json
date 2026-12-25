@@ -1,0 +1,44 @@
+[
+  {
+    "UpstreamPathTemplate": "/syncronize/syncronize-reff/{everything}",
+    "UpstreamHttpMethod": [ "Post", "Get" ],
+    "DownstreamPathTemplate": "/api/SyncronizeReff/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18701
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/syncronize/syncronize-sor/{everything}",
+    "UpstreamHttpMethod": [ "Post", "Get" ],
+    "DownstreamPathTemplate": "/api/SyncronizeSor/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18701
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  }
+]

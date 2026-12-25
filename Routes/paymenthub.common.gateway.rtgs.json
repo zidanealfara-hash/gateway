@@ -1,0 +1,865 @@
+[
+  {
+    "UpstreamPathTemplate": "/rtgs/business-day/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/BusinessDay/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/fee-time/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/FeeTime/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/fee-ttc/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/FeeTtc/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/hello/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Hello/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/member/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Member/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/priority/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Priority/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/admin-message/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/AdminMessage/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/notification-badges/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/NotificationBadges/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/audit-trails/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/AuditTrails/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/balance-report/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/BalanceReport/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/bilateral-limit/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/BilateralLimit/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/bod/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/BOD/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/business-approval/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/BusinessApproval/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/business-setting/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/BusinessSetting/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/cancellation/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Cancellation/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/eod/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/EOD/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/file-transaction-status/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/FileTransactionStatus/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-future-date-out/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentFutureDateOut/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/future-date-transaction/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/FutureDateTransaction/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-approval-in/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentApprovalIn/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-approval-out/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentApprovalOut/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-audit-in/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentAuditIn/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-audit-out/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentAuditOut/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-in-archive/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentInArchive/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/transaction-status-options/{everything}",
+    "UpstreamHttpMethod": [
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/transaction-status-options/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-in/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentIn/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-multiple-approval-out/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentMultipleApprovalOut/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-out-archive/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentOutArchive/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-out-bulk/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentOutBulk/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-out/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentOut/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-summary/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentSummary/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/reconcile-in/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/ReconcileIn/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/reconcile-out/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/ReconcileOut/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/system-param/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SystemParam/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/transaction-types/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransactionTypes/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/rtgs/whitelist-incoming/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/WhitelistIncoming/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  }
+]

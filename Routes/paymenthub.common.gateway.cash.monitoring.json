@@ -1,0 +1,1274 @@
+[  
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/hello/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Hello/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/audit-trails/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/AuditTrails/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/posisi-harian-gwm/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PosisiHarianGWM/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/cabang-bank/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/CabangBank/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/data-master-approval-entity/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/DataMasterApprovalEntity/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/data-parameter-approval-entity/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/DataParameterApprovalEntity/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/dpk-gwm-approval-entity/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/DPKGWMApprovalEntity/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/surat-berharga-transaksi-approval-entity/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SuratBerhargaTransaksiApprovalEntity/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/dpk-harian/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/DPKHarian/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/dpk-rata-rata/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/DPKRataRata/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/global-parameter/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/GlobalParameter/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/kalender-libur/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/KalenderLibur/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/kewajiban-pemenuhan/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/KewajibanPemenuhan/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/kurs-bi/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/KursBI/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/mapping-tipe-transaksi-rtgs/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/MappingTipeTransaksiRTGS/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/periode-pelaporan/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PeriodePelaporan/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/peserta/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Peserta/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/periode-pemenuhan/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PeriodePemenuhan/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/rasio-rate/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/RasioRate/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/rasio-rate-gwm/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/RasioRateGWM/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/rate-acuan/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/RateAcuan/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/rate-provider/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/RateProvider/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/rate-tahunan/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/RateTahunan/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/reksa-dana/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/ReksaDana/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/reksa-dana-balance/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/ReksaDanaBalance/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/remunerasi/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Remunerasi/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/saldo-bank/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SaldoBank/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/saldo-bank-temporary/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SaldoBankTemporary/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/sanksi/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/Sanksi/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/statement-header/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/StatementHeader/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/statement-line/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/StatementLine/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/status-pemenuhan/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/StatusPemenuhan/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/surat-berharga-bank/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SuratBerhargaBank/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/surat-berharga-bank-balance/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SuratBerhargaBankBalance/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/surat-berharga-ssss/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SuratBerhargaSSSS/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/surat-berharga-ssss-balance/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SuratBerhargaSSSSBalance/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-prediksi/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiPrediksi/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-prediksi-group/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiPrediksiGroup/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-reksa-dana/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiReksaDana/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-rtgs/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiRTGS/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-ssss/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiSSSS/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-surat-berharga-bank/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiSuratBerhargaBank/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-valas-approval-entity/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiValasApprovalEntity/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/posisi-transaksi/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PosisiTransaksi/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/store-procedure/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/StoreProcedure/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/nostro-account/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/NostroAccount/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/nostro-balance/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/NostroBalance/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-nostro-harian/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiNostroHarian/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/saldo-nostro-harian/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/SaldoNostroHarian/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-dealer-valas/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiDealerValas/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/transaksi-prediksi-valas/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/TransaksiPrediksiValas/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/gwm-valas/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/gwmValas/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  },
+  {
+    "UpstreamPathTemplate": "/cash-monitoring/file-transaksi-nostro/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/FileTransaksiNostro/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18401
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  }
+]

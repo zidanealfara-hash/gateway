@@ -1,0 +1,26 @@
+[
+  {
+    "UpstreamPathTemplate": "/rtgs/payment-out-ntbs/{everything}",
+    "UpstreamHttpMethod": [
+      "Post",
+      "Get"
+    ],
+    "DownstreamPathTemplate": "/api/PaymentOutNtbs/{everything}",
+    "DownstreamScheme": "http",
+    "DownstreamHostAndPorts": [
+      {
+        "Host": "localhost",
+        "Port": 18301
+      }
+    ],
+    "LoadBalancerOptions": {
+      "Type": "LeastConnection"
+    },
+    "RateLimitOptions": {
+      "EnableRateLimiting": false,
+      "Period": "10s",
+      "PeriodTimespan": 10,
+      "Limit": 100
+    }
+  }
+]

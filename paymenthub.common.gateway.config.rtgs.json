@@ -1,0 +1,217 @@
+{
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:54000"
+  },
+  "Routes": [
+    {
+      "UpstreamPathTemplate": "/inggit/Account/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/Account/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/application-approval/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/ApplicationApproval/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/application-setting/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/ApplicationSetting/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/audit-trails/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/AuditTrails/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/hello/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/Hello/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/menu-assignment/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/MenuAssignment/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/menu/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/Menu/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/user/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/User/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/user-group-assignment/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/UserGroupAssignment/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    },
+    {
+      "UpstreamPathTemplate": "/inggit/user-group/{everything}",
+      "UpstreamHttpMethod": [ "Post", "Get" ],
+      "DownstreamPathTemplate": "/api/UserGroup/{everything}",
+      "DownstreamScheme": "http",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 54001
+        }
+      ],
+      "LoadBalancerOptions": {
+        "Type": "LeastConnection"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "10s",
+        "PeriodTimespan": 10,
+        "Limit": 100
+      }
+    }
+  ]
+}
