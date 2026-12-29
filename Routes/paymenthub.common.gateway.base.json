@@ -9,7 +9,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -33,7 +33,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -57,7 +57,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -81,7 +81,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -105,7 +105,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -129,7 +129,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -153,7 +153,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -177,7 +177,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -201,7 +201,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -225,7 +225,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -249,7 +249,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -273,7 +273,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -297,7 +297,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],
@@ -321,7 +321,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "ph-service",
         "Port": 18101
       }
     ],

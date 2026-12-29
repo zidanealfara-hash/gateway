@@ -9,7 +9,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -33,7 +33,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -57,7 +57,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -81,7 +81,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -105,7 +105,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -129,7 +129,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -153,7 +153,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -177,7 +177,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -201,7 +201,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -225,7 +225,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -249,7 +249,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -273,7 +273,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -297,7 +297,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -321,7 +321,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -345,7 +345,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -369,7 +369,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -393,7 +393,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -417,7 +417,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -441,7 +441,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -465,7 +465,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -489,7 +489,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -513,7 +513,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -537,7 +537,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -561,7 +561,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -584,7 +584,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -608,7 +608,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -632,7 +632,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -656,7 +656,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -680,7 +680,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -704,7 +704,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -728,7 +728,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -752,7 +752,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -776,7 +776,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -800,7 +800,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -824,7 +824,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
@@ -848,7 +848,7 @@
     "DownstreamScheme": "http",
     "DownstreamHostAndPorts": [
       {
-        "Host": "localhost",
+        "Host": "rtgs-service",
         "Port": 18301
       }
     ],
